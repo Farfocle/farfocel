@@ -4,6 +4,8 @@ A C++23 game engine. Minimal, data-oriented, funky, farfocel!
 
 Authors: [Kiju](https://github.com/kijudev), [Tfoedy](https://github.com/Tfoedy), [Stanisław Dera](https://github.com/stanislawdera)
 
+![img](screenshot.png)
+
 ---
 
 ## Modules
